@@ -44,6 +44,7 @@ title: Документы для УНФ
 ### Заказы, счета и основания
 
 - [Заказ покупателя](zakaz-pokupatelya)
+- [Заказ-наряд](zakaz-naryad)
 - [Заказ поставщику](zakaz-postavschiku)
 - [Платёжное поручение](platezhnoe-poruchenie)
 - [Счёт на оплату](schet-na-oplatu)
